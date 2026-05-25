@@ -25,14 +25,46 @@ export interface OfferHighlight {
   description: string;
 }
 
+export interface ServiceItem {
+  title: string;
+  description: string;
+  imageSrc: string;
+  category: "preventive" | "cosmetic" | "restorative";
+}
+
+export interface ProductItem {
+  name: string;
+  summary: string;
+  imageSrc: string;
+  priceFrom: string;
+}
+
+export interface ReviewItem {
+  name: string;
+  result: string;
+  quote: string;
+  imageSrc: string;
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
 export interface DentalTemplateDefinition {
   slug: TemplateSlug;
   pageTitle: string;
   pageDescription: string;
   heroTitle: string;
   heroSubtitle: string;
+  heroImageSrc: string;
+  bookingCtaLabel: string;
   ctas: CtaConfig[];
   highlights: OfferHighlight[];
+  services: ServiceItem[];
+  products: ProductItem[];
+  reviews: ReviewItem[];
+  faqs: FaqItem[];
   trustPoints: string[];
   clinicProfile: ClinicProfile;
 }

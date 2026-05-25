@@ -77,7 +77,7 @@ export function ContactFormSection({ template }: ContactFormSectionProps) {
   };
 
   return (
-    <section id="lead-form" className="w-full bg-zinc-950 py-16 text-white">
+    <section id="booking" className="w-full bg-zinc-950 py-16 text-white">
       <div className="mx-auto grid w-full max-w-6xl gap-8 px-6 md:grid-cols-2 md:px-10">
         <div>
           <h2 className="text-3xl font-semibold tracking-tight">Book your consultation</h2>
@@ -103,14 +103,14 @@ export function ContactFormSection({ template }: ContactFormSectionProps) {
           <form className="mt-6 space-y-4" onSubmit={onSubmit}>
             <input
               required
-              className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2 text-white"
+              className="form-input"
               placeholder="First name"
               value={formInput.firstName}
               onChange={(event) => setFormInput((prev) => ({ ...prev, firstName: event.target.value }))}
             />
             <input
               required
-              className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2 text-white"
+              className="form-input"
               placeholder="Last name"
               value={formInput.lastName}
               onChange={(event) => setFormInput((prev) => ({ ...prev, lastName: event.target.value }))}
@@ -118,20 +118,20 @@ export function ContactFormSection({ template }: ContactFormSectionProps) {
             <input
               required
               type="email"
-              className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2 text-white"
+              className="form-input"
               placeholder="Email address"
               value={formInput.email}
               onChange={(event) => setFormInput((prev) => ({ ...prev, email: event.target.value }))}
             />
             <input
               required
-              className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2 text-white"
+              className="form-input"
               placeholder="Phone number"
               value={formInput.phone}
               onChange={(event) => setFormInput((prev) => ({ ...prev, phone: event.target.value }))}
             />
             <textarea
-              className="w-full rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2 text-white"
+              className="form-input min-h-28"
               placeholder="Anything you'd like us to know?"
               value={formInput.notes}
               onChange={(event) => setFormInput((prev) => ({ ...prev, notes: event.target.value }))}
@@ -139,7 +139,7 @@ export function ContactFormSection({ template }: ContactFormSectionProps) {
             <button
               type="submit"
               disabled={submitting}
-              className="w-full rounded-full bg-sky-500 px-4 py-3 font-semibold text-white transition hover:bg-sky-600 disabled:cursor-not-allowed disabled:opacity-60"
+              className="cta-primary w-full justify-center rounded-full disabled:cursor-not-allowed disabled:opacity-60"
             >
               {submitting ? "Submitting..." : "Submit Request"}
             </button>
