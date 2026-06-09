@@ -1,0 +1,20 @@
+{
+  "practiceName": "Ue Orthodontics Clinics",
+  "practiceAddress": "Kalakhang Maynila Philippines 1001 1474 Recto Ave",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "88261055",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6022009,
+    "lng": 120.9874752
+  }
+}

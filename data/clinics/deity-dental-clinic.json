@@ -1,0 +1,20 @@
+{
+  "practiceName": "Deity Dental Clinic",
+  "practiceAddress": "Nicolas Building 1234 Maceda St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1015",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0926 740 7433",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6181889,
+    "lng": 120.994545
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "practiceName": "Bulilit Dental Clinic",
+  "practiceAddress": "Anttan Residences 908 Espeleta St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8712 6352",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Doctor",
+    "Pediatric dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6005147,
+    "lng": 120.9780996
+  }
+}

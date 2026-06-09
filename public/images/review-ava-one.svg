@@ -1,5 +1,12 @@
 <svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="320" height="320" rx="160" fill="#DBEAFE"/>
-  <circle cx="160" cy="132" r="56" fill="#93C5FD"/>
-  <path d="M80 254C94 210 124 188 160 188C196 188 226 210 240 254" stroke="#2563EB" stroke-width="24" stroke-linecap="round"/>
+  <rect width="320" height="320" rx="160" fill="#e0e7ff"/>
+  
+  <!-- Face/head silhouette -->
+  <circle cx="160" cy="130" r="55" fill="#6366f1"/>
+  
+  <!-- Body/shoulders -->
+  <path d="M70 270c0-40 40-70 90-70s90 30 90 70v10H70v-10Z" fill="#4f46e5"/>
+  
+  <!-- Hair line / extra accent -->
+  <path d="M110 110c10-25 35-40 50-40s40 15 50 40c-15-10-35-15-50-15s-35 5-50 15Z" fill="#312e81"/>
 </svg>

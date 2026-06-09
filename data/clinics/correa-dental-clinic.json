@@ -1,0 +1,20 @@
+{
+  "practiceName": "Correa Dental Clinic",
+  "practiceAddress": "1542-c G Tuazon Street Sampaloc",
+  "practiceCity": "Manila City",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 830 8149",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6039248,
+    "lng": 120.9982295
+  }
+}

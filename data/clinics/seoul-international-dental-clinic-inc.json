@@ -1,0 +1,22 @@
+{
+  "practiceName": "Seoul International Dental Clinic Inc.",
+  "practiceAddress": "Robinsons Place Ermita 1004",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0927 312 5779",
+  "practiceWebsite": "https://www.facebook.com/people/Seoul-International-Dental-Clinic-Inc/100068601512226/",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/people/Seoul-International-Dental-Clinic-Inc/100068601512226/"
+  },
+  "location": {
+    "lat": 14.5747633,
+    "lng": 120.9844666
+  }
+}

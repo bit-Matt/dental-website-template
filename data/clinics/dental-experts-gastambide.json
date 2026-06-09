@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dental Experts Gastambide",
+  "practiceAddress": "622 629 Dalupan St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6024749,
+    "lng": 120.9906235
+  }
+}

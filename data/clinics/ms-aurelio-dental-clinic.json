@@ -1,0 +1,20 @@
+{
+  "practiceName": "Ms Aurelio Dental Clinic",
+  "practiceAddress": "San Rafael St 437",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1005",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0936 095 7039",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5976601,
+    "lng": 120.9918137
+  }
+}

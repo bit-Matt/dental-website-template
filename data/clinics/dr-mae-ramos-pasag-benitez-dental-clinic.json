@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dr. Mae Ramos Pasag-benitez Dental Clinic",
+  "practiceAddress": "Gonzalo Puyat St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8734 8417",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6002307,
+    "lng": 120.9841644
+  }
+}

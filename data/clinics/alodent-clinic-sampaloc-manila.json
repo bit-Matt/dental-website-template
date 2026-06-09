@@ -1,0 +1,22 @@
+{
+  "practiceName": "Alodent Clinic - Sampaloc Manila",
+  "practiceAddress": "St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1015",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "https://www.facebook.com/alodentclinicmanila",
+  "practiceEmail": "alodentph@gmail.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/alodentclinicmanila"
+  },
+  "location": {
+    "lat": 14.6086024,
+    "lng": 120.9865484
+  }
+}

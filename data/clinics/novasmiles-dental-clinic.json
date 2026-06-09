@@ -1,0 +1,20 @@
+{
+  "practiceName": "Novasmiles Dental Clinic",
+  "practiceAddress": "Mayon Street\\n 1114",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0966 817 0071",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6324501,
+    "lng": 120.993042
+  }
+}

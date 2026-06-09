@@ -1,0 +1,20 @@
+{
+  "practiceName": "Bestdent Dental Center",
+  "practiceAddress": "470 San Rafael St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1005",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "https://www.facebook.com/share/18w4TSXTeY/",
+  "practiceEmail": "inquiry.bestdentdentalph@gmail.com",
+  "categories": [
+    "Wholesaler"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5984573,
+    "lng": 120.9913212
+  }
+}

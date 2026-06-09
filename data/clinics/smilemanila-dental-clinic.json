@@ -1,0 +1,20 @@
+{
+  "practiceName": "Smilemanila Dental Clinic",
+  "practiceAddress": "1725 Maria Clara St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0945 157 9615",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6169965,
+    "lng": 120.9896857
+  }
+}

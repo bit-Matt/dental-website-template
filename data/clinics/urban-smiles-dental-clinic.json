@@ -1,0 +1,20 @@
+{
+  "practiceName": "Urban Smiles Dental Clinic",
+  "practiceAddress": "Yuseco Street Corner Felix Huerta Street San Lazaro Business Park",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1003",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6198275,
+    "lng": 120.9775597
+  }
+}

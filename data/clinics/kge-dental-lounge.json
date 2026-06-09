@@ -1,0 +1,22 @@
+{
+  "practiceName": "Kge Dental Lounge",
+  "practiceAddress": "Leon Guinto St. Malate 1724",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1004",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "https://www.facebook.com/KGEDentalLounge/",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/KGEDentalLounge/"
+  },
+  "location": {
+    "lat": 14.5749149,
+    "lng": 120.9900513
+  }
+}

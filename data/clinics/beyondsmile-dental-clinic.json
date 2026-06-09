@@ -1,0 +1,29 @@
+{
+  "practiceName": "Beyondsmile Dental Clinic",
+  "practiceAddress": "D Recto Ave",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0945 655 5114",
+  "practiceWebsite": "https://beyondsmile.ph/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Cosmetic dentist",
+    "Dental radiology",
+    "Dentist",
+    "Emergency dental service",
+    "Endodontist",
+    "Orthodontist"
+  ],
+  "practiceDescription": "One of the trusted dental clinics in Manila offers a wide range of services like implants, surgery, dental braces, veneers, and more.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/beyondsmile20",
+    "instagram": "https://www.instagram.com/beyondsmiledentalclinicph"
+  },
+  "location": {
+    "lat": 14.6012969,
+    "lng": 120.9896886
+  }
+}

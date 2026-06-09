@@ -1,0 +1,20 @@
+{
+  "practiceName": "Mathena Dental Clinic",
+  "practiceAddress": "Jx2r+fc9 Dalupan St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6011598,
+    "lng": 120.9911241
+  }
+}

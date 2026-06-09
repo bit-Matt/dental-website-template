@@ -1,0 +1,22 @@
+{
+  "practiceName": "Febie Dental Clinic",
+  "practiceAddress": "Novelty Corp Bldg. 3388 Santol St Ext",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0915 427 9946",
+  "practiceWebsite": "https://www.facebook.com/febiedentalclinic/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/febiedentalclinic/"
+  },
+  "location": {
+    "lat": 14.6016585,
+    "lng": 121.0065629
+  }
+}

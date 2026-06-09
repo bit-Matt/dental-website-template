@@ -1,0 +1,23 @@
+{
+  "practiceName": "Aragones Dental Clinic",
+  "practiceAddress": "Trp Bldg 801 Gonzalo Puyat St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0927 742 8188",
+  "practiceWebsite": "https://cebudentalimplants.com/content/aragones-dental-clinic",
+  "practiceEmail": "info@cebudentalimplants.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "Cebu Dental Implants specializes in providing a range of dental services including dental implants, orthodontic braces, gum treatments, and teeth whitening. They offer their services in a relaxed and friendly environment, ensuring a high level of patient care and satisfaction.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/cebudentalimplants",
+    "youtube": "https://www.youtube.com/@cebudentalimplants"
+  },
+  "location": {
+    "lat": 14.6007406,
+    "lng": 120.9849568
+  }
+}

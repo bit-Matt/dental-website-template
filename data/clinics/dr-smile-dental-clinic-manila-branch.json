@@ -1,0 +1,23 @@
+{
+  "practiceName": "Dr Smile Dental Clinic - Manila Branch",
+  "practiceAddress": "734 T. Anzures St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0915 915 7285",
+  "practiceWebsite": "https://px.molarsoft.com/_/drsmile",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "Your dental assistant from the 21st century",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/molarsoftapp",
+    "instagram": "https://www.instagram.com/molarsoft.app"
+  },
+  "location": {
+    "lat": 14.6132441,
+    "lng": 121.0010529
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "practiceName": "Racal Dental Clinic",
+  "practiceAddress": "1028 1028 Felix Huertas Rd",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "https://m.facebook.com/racaldental/",
+  "practiceEmail": "renzelracal@gmail.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://m.facebook.com/racaldental/"
+  },
+  "location": {
+    "lat": 14.6071926,
+    "lng": 120.984076
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "practiceName": "Reyes Dental Clinic",
+  "practiceAddress": "Perla St 510",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1012",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 7934 5092",
+  "practiceWebsite": "https://ph.near-place.com/reyes-dental-clinic-514-perla-street-tondo-manila",
+  "practiceEmail": "martintheaker66@gmail.com",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "Near Place offers a gallery of country coats of arms, allowing users to select and explore various national symbols. The platform is designed for individuals interested in heraldry, geography, and cultural representation. It provides information on countries, including their ISO codes and calling codes.",
+  "socialLinks": {
+    "linkedin": "https://www.linkedin.com/company/brondeel-&-partners-boekhouding-&-fiscaliteit"
+  },
+  "location": {
+    "lat": 14.6122952,
+    "lng": 120.9670792
+  }
+}

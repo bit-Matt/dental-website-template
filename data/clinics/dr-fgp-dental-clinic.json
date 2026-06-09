@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dr Fgp Dental Clinic",
+  "practiceAddress": "Mirasol Building Apacible St Cor Taft Ave",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0926 187 7791",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5786362,
+    "lng": 120.98703
+  }
+}

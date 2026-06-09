@@ -1,0 +1,20 @@
+{
+  "practiceName": "Inday Dental Clinic And Laboratory",
+  "practiceAddress": "492 San Rafael St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0998 557 0507",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental laboratory"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5987978,
+    "lng": 120.9907217
+  }
+}

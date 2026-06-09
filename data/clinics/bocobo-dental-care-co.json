@@ -1,0 +1,23 @@
+{
+  "practiceName": "Bocobo Dental Care Co.",
+  "practiceAddress": "1253 Bocobo St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1004",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0922 443 7318",
+  "practiceWebsite": "https://www.bocobodentalcare.com/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "Best Dental Clinic in Manila. Bocobo Dental Care offers you quality and affordable dental treatment with a complete and well-equipped DENTAL CLINIC in Manila.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/bocobodentalcare",
+    "instagram": "https://www.instagram.com/bocobodentalcare"
+  },
+  "location": {
+    "lat": 14.578069,
+    "lng": 120.982349
+  }
+}

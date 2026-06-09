@@ -1,0 +1,20 @@
+{
+  "practiceName": "Pabalan Samonte Dental Clinic",
+  "practiceAddress": "Globe Building Gonzalo St Corner Quezon Boulevard 307",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8734 8417",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.600422,
+    "lng": 120.984186
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "practiceName": "Dental Clinic By Dr. Emil",
+  "practiceAddress": "97 Vicente Cruz St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "https://www.facebook.com/dayanghirang.dental.clinic.manila",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/dayanghirang.dental.clinic.manila"
+  },
+  "location": {
+    "lat": 14.6029516,
+    "lng": 121.0017981
+  }
+}

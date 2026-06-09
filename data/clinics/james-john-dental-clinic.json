@@ -1,0 +1,20 @@
+{
+  "practiceName": "James John Dental Clinic",
+  "practiceAddress": "Loreto St 117",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6030273,
+    "lng": 120.999588
+  }
+}

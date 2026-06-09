@@ -1,0 +1,23 @@
+{
+  "practiceName": "Salomon Dental Clinic-corner Mendiola",
+  "practiceAddress": "D&l Building 2214 Legarda St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0927 984 8000",
+  "practiceWebsite": "http://www.facebook.com/salomondentalph",
+  "practiceEmail": "salomondental@gmail.com",
+  "categories": [
+    "Dental clinic",
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/salomondentalph"
+  },
+  "location": {
+    "lat": 14.6006762,
+    "lng": 120.9914194
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dental Senses",
+  "practiceAddress": "Ever Gotesco Plaza Manila Recto Ave 1958",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 3494 7294",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.601671,
+    "lng": 120.986951
+  }
+}

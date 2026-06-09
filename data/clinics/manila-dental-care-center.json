@@ -1,0 +1,22 @@
+{
+  "practiceName": "Manila Dental Care Center",
+  "practiceAddress": "613 Solana St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1002",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0906 569 5786",
+  "practiceWebsite": "https://facebook.com/ManilaDentalCareCenter",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://facebook.com/ManilaDentalCareCenter"
+  },
+  "location": {
+    "lat": 14.5899872,
+    "lng": 120.9775551
+  }
+}

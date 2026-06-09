@@ -1,0 +1,20 @@
+{
+  "practiceName": "Cg Dental Clinic",
+  "practiceAddress": "Brickley Building Centro St Corner España Blvd 1372",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0916 747 1539",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6077998,
+    "lng": 120.9910149
+  }
+}

@@ -1,6 +1,6 @@
 import { readOptionalEnv, readRequiredEnv } from "@/lib/config/env";
 
-export const TEMPLATE_SLUGS = ["new-patient-offer"] as const;
+export const TEMPLATE_SLUGS = ["new-patient-offer", "beyondsmile-dental"] as const;
 export type TemplateSlug = (typeof TEMPLATE_SLUGS)[number];
 
 type TemplateMap = Record<TemplateSlug, string>;
@@ -33,16 +33,22 @@ export function getGhlServerConfig(): GhlServerConfig {
     formEmbedBaseUrl: readOptionalEnv("GHL_FORM_EMBED_BASE_URL") ?? "https://api.leadconnectorhq.com/widget/form",
     forms: {
       "new-patient-offer": readRequiredEnv("GHL_FORM_ID_NEW_PATIENT_OFFER"),
+      "beyondsmile-dental": readOptionalEnv("GHL_FORM_ID_BEYONDSMILE_DENTAL") ?? "demo-form-id",
     },
     workflows: {
       "new-patient-offer": readRequiredEnv("GHL_WORKFLOW_ID_NEW_PATIENT_OFFER"),
+      "beyondsmile-dental": readOptionalEnv("GHL_WORKFLOW_ID_BEYONDSMILE_DENTAL") ?? "demo-workflow-id",
     },
     calendars: {
       "new-patient-offer": readRequiredEnv("GHL_CALENDAR_ID_NEW_PATIENT_OFFER"),
+      "beyondsmile-dental": readOptionalEnv("GHL_CALENDAR_ID_BEYONDSMILE_DENTAL") ?? "demo-calendar-id",
     },
     tags: {
       "new-patient-offer": splitCsvToValues(
         readOptionalEnv("GHL_TAGS_NEW_PATIENT_OFFER") ?? "new-patient-offer"
+      ),
+      "beyondsmile-dental": splitCsvToValues(
+        readOptionalEnv("GHL_TAGS_BEYONDSMILE_DENTAL") ?? "beyondsmile-dental, demo-mode"
       ),
     },
   };
@@ -54,6 +60,9 @@ export function getGhlPublicConfig(): GhlPublicConfig {
       "new-patient-offer":
         readOptionalEnv("NEXT_PUBLIC_GHL_FORM_ID_NEW_PATIENT_OFFER") ??
         "replace-with-public-form-id",
+      "beyondsmile-dental":
+        readOptionalEnv("NEXT_PUBLIC_GHL_FORM_ID_BEYONDSMILE_DENTAL") ??
+        "demo-form-id",
     },
     siteUrl: readOptionalEnv("NEXT_PUBLIC_SITE_URL") ?? defaultPublicSiteUrl,
   };

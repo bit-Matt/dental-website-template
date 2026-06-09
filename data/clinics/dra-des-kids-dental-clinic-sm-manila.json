@@ -1,0 +1,22 @@
+{
+  "practiceName": "Dra. Des' Kids Dental Clinic (sm Manila)",
+  "practiceAddress": "And San Corner Manila Conception Street Antonio Villegas St 5th Floor Sm City",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0918 431 8730",
+  "practiceWebsite": "https://www.facebook.com/dradeskidsdentalclinic",
+  "practiceEmail": "drades.kidsdental@gmail.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/dradeskidsdentalclinic"
+  },
+  "location": {
+    "lat": 14.5901469,
+    "lng": 120.9830916
+  }
+}

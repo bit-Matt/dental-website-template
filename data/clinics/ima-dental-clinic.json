@@ -1,0 +1,20 @@
+{
+  "practiceName": "I.m.a. Dental Clinic",
+  "practiceAddress": "Jalandoni Building A Mabini Street Corner R Salas Ermita 1000",
+  "practiceCity": "Manila",
+  "practiceState": "Metro Manila",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5835819,
+    "lng": 120.9963226
+  }
+}

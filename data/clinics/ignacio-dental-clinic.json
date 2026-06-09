@@ -1,0 +1,20 @@
+{
+  "practiceName": "Ignacio Dental Clinic",
+  "practiceAddress": "Juan Luna Street",
+  "practiceCity": "Manila City",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6295176,
+    "lng": 120.9741898
+  }
+}

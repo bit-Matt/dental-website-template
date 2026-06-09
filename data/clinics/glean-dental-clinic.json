@@ -1,0 +1,20 @@
+{
+  "practiceName": "Glean Dental Clinic",
+  "practiceAddress": "319c Craig St Cor Gtuazon St Brgy 546",
+  "practiceCity": "Manila",
+  "practiceState": "Metro Manila",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 326 7246",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6079893,
+    "lng": 121.0030746
+  }
+}

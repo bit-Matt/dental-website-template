@@ -1,0 +1,20 @@
+{
+  "practiceName": "SA19 LeTooth Dental Clinic - 878 España Tower",
+  "practiceAddress": "",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0966 310 4535",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6059794,
+    "lng": 120.9892945
+  }
+}

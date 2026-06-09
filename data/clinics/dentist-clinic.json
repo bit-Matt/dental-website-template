@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dentist Clinic",
+  "practiceAddress": "152 Churchgate Road",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1800",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5995124,
+    "lng": 120.9842195
+  }
+}

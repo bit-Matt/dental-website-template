@@ -1,0 +1,20 @@
+{
+  "practiceName": "Madison Dental Clinic And Laboratory",
+  "practiceAddress": "437 San Rafael St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0995 342 8765",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental laboratory"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5971668,
+    "lng": 120.9882739
+  }
+}

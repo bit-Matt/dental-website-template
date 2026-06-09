@@ -1,0 +1,22 @@
+{
+  "practiceName": "Ingaran Dental Clinic",
+  "practiceAddress": "2122-b Espana Blvd. Cor Blumentritt St.",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0927 213 9866",
+  "practiceWebsite": "https://www.facebook.com/Ingarandental/",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/Ingarandental/"
+  },
+  "location": {
+    "lat": 14.6156368,
+    "lng": 120.9995193
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "practiceName": "Smartsmile Dental",
+  "practiceAddress": "Felix Huertas 1902",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1003",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0947 529 5678",
+  "practiceWebsite": "https://www.facebook.com/SmartSmileDentalph/",
+  "practiceEmail": "greenfarb_tzic11@yahoo.com",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/SmartSmileDentalph/"
+  },
+  "location": {
+    "lat": 14.6172304,
+    "lng": 120.9847488
+  }
+}

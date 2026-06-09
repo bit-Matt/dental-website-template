@@ -1,0 +1,22 @@
+{
+  "practiceName": "Clinique Dentaire",
+  "practiceAddress": "G. Tolentino St. Cor. Andalucia St. 2000",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0956 924 2308",
+  "practiceWebsite": "https://www.facebook.com/cliniquedentaireph/",
+  "practiceEmail": "cliniquedentaireph@gmail.com",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/cliniquedentaireph/"
+  },
+  "location": {
+    "lat": 14.6087589,
+    "lng": 120.9865265
+  }
+}

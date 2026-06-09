@@ -1,0 +1,20 @@
+{
+  "practiceName": "Ncr Dental Clinic",
+  "practiceAddress": "1649b G. Tuazon Street",
+  "practiceCity": "Manila",
+  "practiceState": "Metro Manila",
+  "practicePostcode": "1015",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6049109,
+    "lng": 120.9997559
+  }
+}

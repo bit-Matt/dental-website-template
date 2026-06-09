@@ -1,0 +1,23 @@
+{
+  "practiceName": "Medsurdent Dental",
+  "practiceAddress": "579 Gonzalo Puyat St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1014",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 7717 4023",
+  "practiceWebsite": "https://newmedsurdent.com/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental supply store"
+  ],
+  "practiceDescription": "New Medsurdent Dental Supply is a trusted dental supplier in the Philippines, offering high-quality and affordable dental materials, tools, and equipment for dentistry students and professionals nationwide. Shop reliable dental supplies perfect for c",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/newmedsurdent",
+    "instagram": "https://www.instagram.com/newmedsurdent"
+  },
+  "location": {
+    "lat": 14.6010972,
+    "lng": 120.9811636
+  }
+}

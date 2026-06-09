@@ -1,0 +1,25 @@
+{
+  "practiceName": "Liberty Dental Supply Center",
+  "practiceAddress": "507 Evangelista St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8733 4422",
+  "practiceWebsite": "http://www.facebook.com/libertydentalsupply/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Dental supply store",
+    "Dental laboratory",
+    "Dental school"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/libertydentalsupply/"
+  },
+  "location": {
+    "lat": 14.599814,
+    "lng": 120.983379
+  }
+}

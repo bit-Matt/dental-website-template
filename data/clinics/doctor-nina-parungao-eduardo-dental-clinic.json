@@ -1,0 +1,20 @@
+{
+  "practiceName": "Doctor Nina Parungao Eduardo Dental Clinic",
+  "practiceAddress": "P. Sanchez Street",
+  "practiceCity": "Manila City",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5958815,
+    "lng": 121.0214996
+  }
+}

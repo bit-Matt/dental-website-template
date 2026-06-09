@@ -1,0 +1,20 @@
+{
+  "practiceName": "Fab Smiles Dental Clinic Manila",
+  "practiceAddress": "2141 Recto Ave",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0945 367 6046",
+  "practiceWebsite": "http://www.fabsmiles.weebly.com/",
+  "practiceEmail": "",
+  "categories": [
+    "Cosmetic dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6007843,
+    "lng": 120.9905242
+  }
+}

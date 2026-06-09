@@ -1,0 +1,20 @@
+{
+  "practiceName": "Male Dental Clinic",
+  "practiceAddress": "Baco 8",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1114",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0926 748 3528",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6214266,
+    "lng": 120.9970245
+  }
+}

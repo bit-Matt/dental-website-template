@@ -1,0 +1,30 @@
+{
+  "practiceName": "Urban Smiles Dental Clinic Winford Hotel Manila",
+  "practiceAddress": "Zone 035 San Lazaro Tourism And Business Park Brgy. 350 Consuelo St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1600",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 303 8424",
+  "practiceWebsite": "https://www.urbansmiles.com.ph/",
+  "practiceEmail": "support@urbansmiles.com.ph",
+  "categories": [
+    "Dental clinic",
+    "Cosmetic dentist",
+    "Dental implants provider",
+    "Orthodontist",
+    "Teeth whitening service"
+  ],
+  "practiceDescription": "Our team of expert dentists have gone through several trainings, locally and internationally. With the support of our dental nurses, hygienist, dental assistants and front desk officers, we offer you unmatched personalized service",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/urbansmilesph",
+    "instagram": "https://www.instagram.com/urbansmilesph",
+    "x": "https://www.x.com/urbansmilesph",
+    "linkedin": "https://www.linkedin.com/company/urban-smiles-dental-clinic-manila",
+    "youtube": "https://www.youtube.com/@urbansmiles"
+  },
+  "location": {
+    "lat": 14.6174518,
+    "lng": 120.9870518
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "practiceName": "Chun Dental Clinic 华侨牙科诊所",
+  "practiceAddress": "572 Yuchengco St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1006",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 113 5268",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6002855,
+    "lng": 120.9757502
+  }
+}

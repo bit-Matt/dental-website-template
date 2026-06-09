@@ -1,0 +1,24 @@
+{
+  "practiceName": "Sangalang Dental Clinic",
+  "practiceAddress": "454 A San Rafael St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0906 546 1048",
+  "practiceWebsite": "http://www.facebook.com/sangalangdentalclinic",
+  "practiceEmail": "sangalangdentalcliniclab@gmail.com",
+  "categories": [
+    "Dental clinic",
+    "Dental laboratory",
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/sangalangdentalclinic"
+  },
+  "location": {
+    "lat": 14.598078,
+    "lng": 120.991702
+  }
+}

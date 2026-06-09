@@ -1,0 +1,20 @@
+{
+  "practiceName": "Sign Dental Clinic And Laboratory",
+  "practiceAddress": "1301 Arlegui St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0966 644 4587",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5967099,
+    "lng": 120.9917323
+  }
+}

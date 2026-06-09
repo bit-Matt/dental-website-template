@@ -1,0 +1,20 @@
+{
+  "practiceName": "Nixon B De Guzman Dental Clinic",
+  "practiceAddress": "Zone 039",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6000004,
+    "lng": 120.9830017
+  }
+}

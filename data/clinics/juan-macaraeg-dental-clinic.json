@@ -1,0 +1,20 @@
+{
+  "practiceName": "Juan Macaraeg Dental Clinic",
+  "practiceAddress": "816 G Puyat",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6008513,
+    "lng": 120.9804004
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "practiceName": "Merven Dental Clinic And Laboratory",
+  "practiceAddress": "Ronquillo St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8733 0105",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.600082,
+    "lng": 120.980777
+  }
+}

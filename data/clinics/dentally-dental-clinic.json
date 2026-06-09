@@ -1,0 +1,22 @@
+{
+  "practiceName": "Dentally Dental Clinic",
+  "practiceAddress": "J. Barlin Corner Eloisa St 1226-1228",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1015",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0945 503 0613",
+  "practiceWebsite": "https://www.facebook.com/dentallydentalclinic",
+  "practiceEmail": "dentallydentalclinic@gmail.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/dentallydentalclinic"
+  },
+  "location": {
+    "lat": 14.6086073,
+    "lng": 120.9871899
+  }
+}

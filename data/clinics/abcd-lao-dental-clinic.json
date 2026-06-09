@@ -1,0 +1,22 @@
+{
+  "practiceName": "Abcd Lao Dental Clinic",
+  "practiceAddress": "1629 Fajardo St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0998 988 5685",
+  "practiceWebsite": "http://facebook.com/abcdlaodentalclinic",
+  "practiceEmail": "abcdlaodentalclinic@gmail.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://facebook.com/abcdlaodentalclinic"
+  },
+  "location": {
+    "lat": 14.6087739,
+    "lng": 120.9960926
+  }
+}

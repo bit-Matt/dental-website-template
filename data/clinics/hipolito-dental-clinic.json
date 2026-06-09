@@ -1,0 +1,20 @@
+{
+  "practiceName": "Hipolito Dental Clinic",
+  "practiceAddress": "Florentino Torres Street",
+  "practiceCity": "Manila City",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5701389,
+    "lng": 121.0026169
+  }
+}

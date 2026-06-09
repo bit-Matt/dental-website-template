@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dennis & Danica Dental Clinic",
+  "practiceAddress": "Zone 040 1007 Bilibid Viejo St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6004977,
+    "lng": 120.987595
+  }
+}

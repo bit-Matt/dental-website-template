@@ -1,0 +1,24 @@
+{
+  "practiceName": "Dkenjomar Dental Clinic And Laboratory",
+  "practiceAddress": "454b San Rafael St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0906 546 1048",
+  "practiceWebsite": "https://www.facebook.com/Dkenjomar-Dental-Clinic-Laboratory-103451245335638",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Dental laboratory",
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/Dkenjomar-Dental-Clinic-Laboratory-103451245335638"
+  },
+  "location": {
+    "lat": 14.5981295,
+    "lng": 120.9920538
+  }
+}

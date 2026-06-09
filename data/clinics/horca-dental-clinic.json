@@ -1,0 +1,22 @@
+{
+  "practiceName": "Horca Dental Clinic",
+  "practiceAddress": "Hxxj+j8j",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "https://www.facebook.com/Horcadentalclinic",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/Horcadentalclinic"
+  },
+  "location": {
+    "lat": 14.5990801,
+    "lng": 120.980756
+  }
+}

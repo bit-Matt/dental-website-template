@@ -1,0 +1,20 @@
+{
+  "practiceName": "D. Herrera Dental Center",
+  "practiceAddress": "488 San Rafael St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1005",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0905 256 4694",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5988772,
+    "lng": 120.9909061
+  }
+}

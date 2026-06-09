@@ -1,0 +1,21 @@
+{
+  "practiceName": "Jc`s Dental Clinic",
+  "practiceAddress": "2108 Legarda St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 811 3766",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6008663,
+    "lng": 120.9951444
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "practiceName": "Smile & Style Dental Clinic",
+  "practiceAddress": "7 913 Nicanor Reyes St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0916 472 3386",
+  "practiceWebsite": "https://m.facebook.com/smileandstyledentalclinic/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://m.facebook.com/smileandstyledentalclinic/"
+  },
+  "location": {
+    "lat": 14.6046463,
+    "lng": 120.987697
+  }
+}

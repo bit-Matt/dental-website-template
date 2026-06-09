@@ -1,0 +1,20 @@
+{
+  "practiceName": "Zenaida Arquilla Dental Clinic",
+  "practiceAddress": "Zone 039 F Carriedo St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5988647,
+    "lng": 120.9819318
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "practiceName": "Carreon-munsayac-pilotin Dental Clinic",
+  "practiceAddress": "Don Quijote Street",
+  "practiceCity": "Manila",
+  "practiceState": "Metro Manila",
+  "practicePostcode": "1015",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6113291,
+    "lng": 120.9934235
+  }
+}

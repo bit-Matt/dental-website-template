@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dok Mond Lopez Dental Clinic",
+  "practiceAddress": "Dahlia Tower Suntrust Parkview Condominium 181 Natividad Lopez St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0976 394 4498",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5910634,
+    "lng": 120.9835545
+  }
+}

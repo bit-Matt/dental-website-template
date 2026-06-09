@@ -1,0 +1,20 @@
+{
+  "practiceName": "Meneses Dental Clinic",
+  "practiceAddress": "Room 307 Consuelo Building 990 Nicanor Reyes Street",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8251 3070",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.603617,
+    "lng": 120.987716
+  }
+}
