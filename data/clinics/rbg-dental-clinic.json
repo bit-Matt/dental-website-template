@@ -1,0 +1,20 @@
+{
+  "practiceName": "Rbg Dental Clinic",
+  "practiceAddress": "1353 Mabini Street",
+  "practiceCity": "Manila City",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5765524,
+    "lng": 120.981575
+  }
+}

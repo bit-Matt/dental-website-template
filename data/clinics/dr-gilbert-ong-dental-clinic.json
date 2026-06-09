@@ -1,0 +1,22 @@
+{
+  "practiceName": "Dr. Gilbert Ong Dental Clinic",
+  "practiceAddress": "Old Sta.mesa St. Sta.mesa 4408",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1016",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8713 2835",
+  "practiceWebsite": "https://www.facebook.com/drgilbertongdentalclinic/",
+  "practiceEmail": "drgilbertongdentalclinic@gmail.com",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/drgilbertongdentalclinic/"
+  },
+  "location": {
+    "lat": 14.6011934,
+    "lng": 121.0125427
+  }
+}

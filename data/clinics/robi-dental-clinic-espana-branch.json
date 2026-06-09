@@ -1,0 +1,22 @@
+{
+  "practiceName": "Robi Dental Clinic - Espana Branch",
+  "practiceAddress": "Didache Bldg Espana Blvd Corner Valencia 1508",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0923 088 8350",
+  "practiceWebsite": "http://www.facebook.com/robidentalclinic",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/robidentalclinic"
+  },
+  "location": {
+    "lat": 14.609157,
+    "lng": 120.9925242
+  }
+}

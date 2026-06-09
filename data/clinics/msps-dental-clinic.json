@@ -1,0 +1,23 @@
+{
+  "practiceName": "Msps Dental Clinic",
+  "practiceAddress": "927 Padre Campa St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0915 472 0218",
+  "practiceWebsite": "https://mspsclinic.dental-dr-nearby.com/",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "Welcome to Dental Doctor Nearby Philippines! Our goal is to curate independent dental practices and dentists in this site.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/radiantsmilemindoro",
+    "instagram": "https://www.instagram.com/radiantsmiledentalclinics"
+  },
+  "location": {
+    "lat": 14.6060197,
+    "lng": 120.9879675
+  }
+}

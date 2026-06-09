@@ -1,0 +1,20 @@
+{
+  "practiceName": "Premium Smile Dental Clinic",
+  "practiceAddress": "826 Gonzalo Puyat St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "https://www.facebook.com/share/1BAXv8qV47/",
+  "practiceEmail": "dentalclinicpremiumsmile@gmail.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6006104,
+    "lng": 120.9852816
+  }
+}

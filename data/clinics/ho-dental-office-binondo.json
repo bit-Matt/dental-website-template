@@ -1,0 +1,29 @@
+{
+  "practiceName": "Ho Dental Office Binondo",
+  "practiceAddress": "Pacific Centre 7th Floor 460 Quintin Paredes Road",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1006",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0976 262 6227",
+  "practiceWebsite": "https://www.hodentaloffice.com/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Cosmetic dentist",
+    "Dentist",
+    "Dental radiology",
+    "Oral surgeon",
+    "Orthodontist",
+    "Prosthodontist"
+  ],
+  "practiceDescription": "Dental care by Dr. Jedrek Lenci S. Ho located in Binondo, Manila, Philippines | General and Cosmetic Dentistry * Orthodontics * Minor Oral Surgery | 牙科醫生/歯医者/치과의사",
+  "socialLinks": {
+    "instagram": "https://www.instagram.com/binondodentist",
+    "x": "https://x.com/intent/tweet"
+  },
+  "location": {
+    "lat": 14.5984702,
+    "lng": 120.9757949
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "practiceName": "Patriarca Dental Clinic",
+  "practiceAddress": "429 Zone 044 Sampaloc",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5990911,
+    "lng": 120.9812578
+  }
+}

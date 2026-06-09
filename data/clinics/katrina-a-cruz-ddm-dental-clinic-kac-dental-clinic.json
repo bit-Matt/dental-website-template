@@ -1,0 +1,20 @@
+{
+  "practiceName": "Katrina A. Cruz, Ddm Dental Clinic/ Kac Dental Clinic",
+  "practiceAddress": "1804 Taft Ave",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1004",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0947 580 2800",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5737229,
+    "lng": 120.9897943
+  }
+}

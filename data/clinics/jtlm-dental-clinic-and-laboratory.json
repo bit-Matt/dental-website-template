@@ -1,0 +1,20 @@
+{
+  "practiceName": "Jtlm Dental Clinic And Laboratory",
+  "practiceAddress": "439 E San Rafael St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1005",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 7796 4068",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5976653,
+    "lng": 120.9914179
+  }
+}

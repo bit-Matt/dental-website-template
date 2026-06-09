@@ -1,0 +1,20 @@
+{
+  "practiceName": "Jav Kiefer Dental Clinic And Laboratory",
+  "practiceAddress": "1026 Bilibid Viejo St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0999 511 9390",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6000508,
+    "lng": 120.9878969
+  }
+}

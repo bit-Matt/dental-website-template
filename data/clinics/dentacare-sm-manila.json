@@ -1,0 +1,23 @@
+{
+  "practiceName": "Dentacare Sm Manila",
+  "practiceAddress": "Natividad Lopez St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0998 868 9387",
+  "practiceWebsite": "https://dentacarephilippines.com.ph/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "Your trusted dental care provider in the Philippines. Expert dentists, modern facilities, and comprehensive dental services for the whole family.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/DentacarePhilippines",
+    "instagram": "https://www.instagram.com/dentacarephils"
+  },
+  "location": {
+    "lat": 14.5901469,
+    "lng": 120.9830916
+  }
+}

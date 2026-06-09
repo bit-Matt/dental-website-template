@@ -1,0 +1,24 @@
+{
+  "practiceName": "Asian Base Dental Group (robinsons Place, Manila)",
+  "practiceAddress": "Pedro Gil St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8559 8982",
+  "practiceWebsite": "https://www.asianbasedental.com/",
+  "practiceEmail": "info@asianbasedental.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "Asian Base Dental Group, Inc (ABDG) was established in August 2006 founded by its incorporators: Dr. Barbara Ibe – Yabuuchi, Dr. Annabel Koa – Ong, Mr. Sherwin Koa, and Ms. Sharon Ibe. They are highly dedicated and hardworking dental practitioners who provide up-to-date quality service in the fields of general dentistry, pediatric dentistry, aesthetic dentistry, orthodontics, surgery, and implants.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/asianbasedentalgroup",
+    "instagram": "https://www.instagram.com/asianbasedentalgroup",
+    "linkedin": "https://www.linkedin.com/company/asian-base-dental"
+  },
+  "location": {
+    "lat": 14.576092,
+    "lng": 120.9836112
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "practiceName": "Excellent Smile Dental Center",
+  "practiceAddress": "1547 Pedro Gil St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0939 902 0862",
+  "practiceWebsite": "https://cebudentalimplants.com/content/excellent-smile-w-aguila-dental-center",
+  "practiceEmail": "info@cebudentalimplants.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "Cebu Dental Implants specializes in providing a range of dental services including dental implants, orthodontic braces, gum treatments, and teeth whitening. They offer their services in a relaxed and friendly environment, ensuring a high level of patient care and satisfaction.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/cebudentalimplants",
+    "youtube": "https://www.youtube.com/@cebudentalimplants"
+  },
+  "location": {
+    "lat": 14.5788436,
+    "lng": 120.9999728
+  }
+}

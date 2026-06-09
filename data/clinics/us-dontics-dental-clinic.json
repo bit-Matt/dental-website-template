@@ -1,0 +1,20 @@
+{
+  "practiceName": "Us Dontics Dental Clinic",
+  "practiceAddress": "Ramon Magsaysay Boulevard",
+  "practiceCity": "Manila City",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6016464,
+    "lng": 121.0029068
+  }
+}

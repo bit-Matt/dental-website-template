@@ -1,0 +1,20 @@
+{
+  "practiceName": "Madison Dental Clinic & Laboratory - Mendiola",
+  "practiceAddress": "2214 Legarda St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0906 223 3049",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6005992,
+    "lng": 120.9914251
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "practiceName": "Great Smile Dental Center",
+  "practiceAddress": "Concepcion Cor Antonio Villegas St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8588 0079",
+  "practiceWebsite": "https://www.facebook.com/GreatSmileDentalCenter/",
+  "practiceEmail": "greatsmiledental@yahoo.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/GreatSmileDentalCenter/"
+  },
+  "location": {
+    "lat": 14.5900968,
+    "lng": 120.9827433
+  }
+}

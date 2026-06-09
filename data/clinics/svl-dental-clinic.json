@@ -1,0 +1,20 @@
+{
+  "practiceName": "Svl Dental Clinic",
+  "practiceAddress": "Rizal Ave Santa Cruz 764",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0956 174 4366",
+  "practiceWebsite": "https://svldentalclinic.com/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "Reliable dental care for toothaches, chipped teeth, lost fillings, and more. Same-day appointments available. Call (888) 643-0461.",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6033077,
+    "lng": 120.982084
+  }
+}

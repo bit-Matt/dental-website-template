@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dent In La Bouche Dental Clinic",
+  "practiceAddress": "Buenos Aires St 3555 1008",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 152 5480",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6028004,
+    "lng": 121.009285
+  }
+}

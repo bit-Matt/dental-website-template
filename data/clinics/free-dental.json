@@ -1,0 +1,20 @@
+{
+  "practiceName": "Free Dental",
+  "practiceAddress": "2021 Mendiola St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5994713,
+    "lng": 120.9919145
+  }
+}

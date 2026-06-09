@@ -1,0 +1,22 @@
+{
+  "practiceName": "Dental Alley Dental Clinic",
+  "practiceAddress": "Room 205 Trina Place 507 Salas Street",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0995 545 9939",
+  "practiceWebsite": "https://m.facebook.com/Dental-Alley-Dental-Clinic-104279645246314",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://m.facebook.com/Dental-Alley-Dental-Clinic-104279645246314"
+  },
+  "location": {
+    "lat": 14.5755122,
+    "lng": 120.9825788
+  }
+}

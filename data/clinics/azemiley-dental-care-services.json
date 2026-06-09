@@ -1,0 +1,20 @@
+{
+  "practiceName": "Azemiley Dental Care Services",
+  "practiceAddress": "537 Earnshaw St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1015",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0939 915 1223",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6038601,
+    "lng": 120.9927405
+  }
+}

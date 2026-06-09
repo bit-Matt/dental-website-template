@@ -1,0 +1,22 @@
+{
+  "practiceName": "Smileih Dental Clinic",
+  "practiceAddress": "Loyola St Barangay 458 1388",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0931 790 8330",
+  "practiceWebsite": "https://www.facebook.com/smileihdentalclinic/",
+  "practiceEmail": "smileihdentalclinic@gmail.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/smileihdentalclinic/"
+  },
+  "location": {
+    "lat": 14.6068829,
+    "lng": 120.9921648
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "practiceName": "Smile More Dental Clinic",
+  "practiceAddress": "Adriatico Condominium Padre Faura St Corner Bocobo St 8",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0905 335 0118",
+  "practiceWebsite": "https://www.smilemore.ph/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Cosmetic dentist",
+    "Dental implants periodontist",
+    "Dental implants provider",
+    "Dentist",
+    "Denture care center",
+    "Endodontist",
+    "Periodontist",
+    "Prosthodontist",
+    "Teeth whitening service"
+  ],
+  "practiceDescription": "Smile More Dental Clinic is a top-rated dental facility located in Ermita, Manila, Philippines, known for its outstanding dentists and comprehensive dental services. The clinic caters to both local and international patients, offering a wide range of treatments including general, cosmetic, and specialty dentistry.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/SmileMorePH",
+    "instagram": "https://www.instagram.com/smilemore_ph",
+    "youtube": "https://www.youtube.com/watch"
+  },
+  "location": {
+    "lat": 14.5778112,
+    "lng": 120.982882
+  }
+}

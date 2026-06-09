@@ -1,0 +1,20 @@
+{
+  "practiceName": "Mct Ang Dental Clinic",
+  "practiceAddress": "Del Fiero St 640",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1013",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8521 9764",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6265755,
+    "lng": 120.9729843
+  }
+}

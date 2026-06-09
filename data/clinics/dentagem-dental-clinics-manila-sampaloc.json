@@ -1,0 +1,30 @@
+{
+  "practiceName": "Dentagem Dental Clinics Manila Sampaloc",
+  "practiceAddress": "654 Dalupan St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8358 8493",
+  "practiceWebsite": "https://www.dentagem.com/",
+  "practiceEmail": "contact@dentagem.com",
+  "categories": [
+    "Dental clinic",
+    "Cosmetic dentist",
+    "Dental implants periodontist",
+    "Dentist",
+    "Emergency dental service",
+    "Hospital",
+    "Oral surgeon",
+    "Orthodontist",
+    "Pediatric dentist"
+  ],
+  "practiceDescription": "Affordable Dental Clinic | Affordable Dentists | Dental Braces | Ortho | Orthodontics | Flexible Dentures | Dental Veneers | Dental Crowns | Laser Teeth Whitening | Toothache |Tooth pain| Dental Extractions | Dental Fillings | Dental Cleaning | Provi",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/dentagem"
+  },
+  "location": {
+    "lat": 14.6031824,
+    "lng": 120.9902869
+  }
+}

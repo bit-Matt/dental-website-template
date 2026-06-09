@@ -1,0 +1,30 @@
+{
+  "practiceName": "Millennium Smiles Dental Center",
+  "practiceAddress": "R Square Mall Taft Ave 3f",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1009",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0928 503 8576",
+  "practiceWebsite": "https://millenniumsmilesdc.com/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Dental hygienist",
+    "Dental radiology",
+    "Endodontist",
+    "Oral surgeon",
+    "Orthodontist",
+    "Periodontist",
+    "Prosthodontist",
+    "Teeth whitening service"
+  ],
+  "practiceDescription": "Dental Clinic in Manila creating smiles that last a lifetime! Expert care, advanced technology. Schedule your appointment today.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/Millenniumsmilesdc"
+  },
+  "location": {
+    "lat": 14.5623234,
+    "lng": 120.9956042
+  }
+}

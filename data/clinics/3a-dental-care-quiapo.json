@@ -1,0 +1,20 @@
+{
+  "practiceName": "3a Dental Care Quiapo",
+  "practiceAddress": "780 R. Hidalgo St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5988011,
+    "lng": 120.9831227
+  }
+}

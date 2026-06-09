@@ -1,0 +1,20 @@
+{
+  "practiceName": "Ponce-penaflorida Dental Clinic",
+  "practiceAddress": "1688-1754 R-9",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 516 1066",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Doctor"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6149573,
+    "lng": 120.9827954
+  }
+}

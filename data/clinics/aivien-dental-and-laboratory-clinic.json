@@ -1,0 +1,24 @@
+{
+  "practiceName": "Aivien Dental And Laboratory Clinic",
+  "practiceAddress": "1025 Bilibid Viejo St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0926 691 5201",
+  "practiceWebsite": "https://www.facebook.com/bovicdentalclinicandlab",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Dental laboratory",
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/bovicdentalclinicandlab"
+  },
+  "location": {
+    "lat": 14.6001806,
+    "lng": 120.9879726
+  }
+}

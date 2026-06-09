@@ -1,0 +1,22 @@
+{
+  "practiceName": "Rebecca Dental Clinic",
+  "practiceAddress": "20 1113",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0995 788 9511",
+  "practiceWebsite": "https://www.facebook.com/rebeccadentalclinic/",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/rebeccadentalclinic/"
+  },
+  "location": {
+    "lat": 14.6154709,
+    "lng": 121.0055542
+  }
+}

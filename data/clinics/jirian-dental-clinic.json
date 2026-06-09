@@ -1,0 +1,20 @@
+{
+  "practiceName": "Jirian Dental Clinic",
+  "practiceAddress": "618 Earnshaw St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.605127,
+    "lng": 120.9932855
+  }
+}

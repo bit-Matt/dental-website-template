@@ -1,0 +1,27 @@
+{
+  "practiceName": "Precision Smile Dental Clinic",
+  "practiceAddress": "857 Galicia St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0908 865 4180",
+  "practiceWebsite": "https://precisionsmiledentalclinic.com/",
+  "practiceEmail": "psdc.website@gmail.com",
+  "categories": [
+    "Dental clinic",
+    "Cosmetic dentist",
+    "Oral surgeon",
+    "Orthodontist",
+    "Teeth whitening service"
+  ],
+  "practiceDescription": "Experience professional dental care at our dental clinic in Sampaloc, Manila. Conveniently located near UST and the U-Belt, we offer gentle and affordable treatments for every smile.",
+  "socialLinks": {
+    "facebook": "https://web.facebook.com/precisionsmile.dentalclinic",
+    "instagram": "https://www.instagram.com/precisionsmile.dentalclinic"
+  },
+  "location": {
+    "lat": 14.6065937,
+    "lng": 120.9904948
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "practiceName": "Basman Dental Clinic",
+  "practiceAddress": "Room 304 Globe Building Gonzalo Puyat St Cor Quezon Boulevard 307",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 7263 6002",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6005786,
+    "lng": 120.9841389
+  }
+}

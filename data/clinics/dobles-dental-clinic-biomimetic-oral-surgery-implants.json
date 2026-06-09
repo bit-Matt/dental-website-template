@@ -1,0 +1,24 @@
+{
+  "practiceName": "Dobles Dental Clinic (biomimetic | Oral Surgery | Implants)",
+  "practiceAddress": "1693 1003 Mayhaligue St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1003",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0932 900 5995",
+  "practiceWebsite": "http://fb.com/dentaldobles",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Dentist",
+    "Dental implants periodontist",
+    "Denture care center",
+    "Periodontist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6087073,
+    "lng": 120.9839281
+  }
+}

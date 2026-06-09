@@ -1,0 +1,20 @@
+{
+  "practiceName": "Villanueva Dental Clinic",
+  "practiceAddress": "Ongpin St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8733 3066",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.601527,
+    "lng": 120.9776164
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "practiceName": "Glamsmiles Dental Clinic - P. Campa St. Manila",
+  "practiceAddress": "Kb 838 Padre Campa St 2f",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0916 691 7684",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Orthodontist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6051909,
+    "lng": 120.9891581
+  }
+}

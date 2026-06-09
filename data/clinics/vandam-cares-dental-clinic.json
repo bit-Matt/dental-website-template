@@ -1,0 +1,22 @@
+{
+  "practiceName": "Vandam Cares Dental Clinic",
+  "practiceAddress": "San Marcelino St Corner Remedios St 1906",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1004",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 311 0816",
+  "practiceWebsite": "https://www.facebook.com/vandamcaresdentalclinic",
+  "practiceEmail": "vandamcares_dentalclinic@yahoo.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/vandamcaresdentalclinic"
+  },
+  "location": {
+    "lat": 14.5732203,
+    "lng": 120.9926456
+  }
+}

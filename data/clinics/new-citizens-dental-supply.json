@@ -1,0 +1,25 @@
+{
+  "practiceName": "New Citizen's Dental Supply",
+  "practiceAddress": "655 Paterno St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8733 2977",
+  "practiceWebsite": "https://www.ncdsdental.com/",
+  "practiceEmail": "contact@ncdsdental.com",
+  "categories": [
+    "Dental supply store"
+  ],
+  "practiceDescription": "Distribution company focused on dental consumables and equipment.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/ncdsdental",
+    "instagram": "https://www.instagram.com/newcitizensdental",
+    "x": "https://langleyrx.com",
+    "youtube": "https://youtu.be/7vqSX06YmjA"
+  },
+  "location": {
+    "lat": 14.5997397,
+    "lng": 120.9830662
+  }
+}

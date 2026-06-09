@@ -1,0 +1,23 @@
+{
+  "practiceName": "Twinklesmile Dental Clinic - Manila",
+  "practiceAddress": "",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1004",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0916 165 0212",
+  "practiceWebsite": "https://m.facebook.com/twinklesmiledentalclinic/",
+  "practiceEmail": "twinklesmiledental@gmail.com",
+  "categories": [
+    "Dental clinic",
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://m.facebook.com/twinklesmiledentalclinic/"
+  },
+  "location": {
+    "lat": 14.563151,
+    "lng": 120.994398
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dr Castro Dental Clinic Dicas",
+  "practiceAddress": "800 San Sebastian St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.601094,
+    "lng": 120.9891827
+  }
+}

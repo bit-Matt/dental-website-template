@@ -1,0 +1,27 @@
+{
+  "practiceName": "White House Dental Clinic - Sm San Lazaro",
+  "practiceAddress": "Felix Huertas St Corner Lacson Ave Santa Cruz",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1014",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0935 343 9000",
+  "practiceWebsite": "https://www.whitehousedentalopticalclinic.com/",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Cosmetic dentist",
+    "Dental implants provider",
+    "Endodontist",
+    "Eye care center",
+    "Ophthalmology clinic",
+    "Optician",
+    "Orthodontist"
+  ],
+  "practiceDescription": "White House Dental Optical Clinic",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6176396,
+    "lng": 120.9859957
+  }
+}

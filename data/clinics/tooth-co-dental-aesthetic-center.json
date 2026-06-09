@@ -1,0 +1,22 @@
+{
+  "practiceName": "Tooth & Co. Dental Aesthetic Center",
+  "practiceAddress": "109 59 E Rodriguez Sr. Ave 1100",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0925 838 9294",
+  "practiceWebsite": "https://www.facebook.com/people/Tooth-Co-Dental-Aesthetic-Center/100057837451802/",
+  "practiceEmail": "co.tooth@gmail.com",
+  "categories": [
+    "Cosmetic dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/people/Tooth-Co-Dental-Aesthetic-Center/100057837451802/"
+  },
+  "location": {
+    "lat": 14.6220636,
+    "lng": 121.0260468
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "practiceName": "Chds Family Dental Clinic",
+  "practiceAddress": "Altura Str Sampaloc Manila 6008",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0936 154 4876",
+  "practiceWebsite": "https://www.facebook.com/chdsfamilydentalclinicstamesa/",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/chdsfamilydentalclinicstamesa/"
+  },
+  "location": {
+    "lat": 14.6047745,
+    "lng": 121.0092087
+  }
+}

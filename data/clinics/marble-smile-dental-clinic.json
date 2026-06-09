@@ -1,0 +1,20 @@
+{
+  "practiceName": "Marble Smile Dental Clinic",
+  "practiceAddress": "Ue Stall 16 Dalupan St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 542 4313",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6013457,
+    "lng": 120.9908505
+  }
+}

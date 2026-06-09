@@ -1,0 +1,30 @@
+{
+  "practiceName": "Oral Confidence Orthodental - Manila Branch",
+  "practiceAddress": "De Leon Center 1151 Del Pilar St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0920 948 3973",
+  "practiceWebsite": "https://www.oralconfidence.com/",
+  "practiceEmail": "info@oralconfidence.com",
+  "categories": [
+    "Dental clinic",
+    "Cosmetic dentist",
+    "Dental radiology",
+    "Endodontist",
+    "Oral surgeon",
+    "Orthodontist",
+    "Periodontist",
+    "Prosthodontist"
+  ],
+  "practiceDescription": "Oral Confidence Ortho-Dental Clinic provides high quality treatment and services at very affordable prices. It caters to diverse dental services through multi-disciplinary approach to dentistry along with the use of its modern dental equipment. (Private company)",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/OralConfidenceDental",
+    "linkedin": "https://www.linkedin.com/company/oral-confidence-orthodental"
+  },
+  "location": {
+    "lat": 14.5782288,
+    "lng": 120.9797932
+  }
+}

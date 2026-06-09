@@ -1,0 +1,22 @@
+{
+  "practiceName": "Buding's Dental Clinic And Laboratory",
+  "practiceAddress": "445 1005 San Rafael St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1005",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0915 378 0447",
+  "practiceWebsite": "https://www.facebook.com/Budings-Dental-Laboratory-104238084993063",
+  "practiceEmail": "",
+  "categories": [
+    "Dental laboratory"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/Budings-Dental-Laboratory-104238084993063"
+  },
+  "location": {
+    "lat": 14.5976778,
+    "lng": 120.9913466
+  }
+}

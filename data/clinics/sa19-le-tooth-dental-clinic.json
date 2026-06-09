@@ -1,0 +1,22 @@
+{
+  "practiceName": "Sa19 Le Tooth Dental Clinic",
+  "practiceAddress": "1429 A.h Lacson Avenue",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1014",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "https://www.facebook.com/SA19LETOOTHDENTALCLINIC/",
+  "practiceEmail": "sa19letoothdentalclinic@gmail.com",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/SA19LETOOTHDENTALCLINIC/"
+  },
+  "location": {
+    "lat": 14.6152411,
+    "lng": 120.987114
+  }
+}

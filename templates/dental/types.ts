@@ -11,6 +11,27 @@ export interface ClinicProfile {
   doctorSpecialty: string;
   financingOptions: string;
   proceduresOffered: string;
+  practicePostcode?: string;
+  practiceCountry?: string;
+  practiceEmail?: string;
+  practiceWebsite?: string;
+  practiceDescription?: string;
+  socialLinks?: SocialLinks;
+  location?: GeoLocation;
+  categories?: string[];
+}
+
+export interface SocialLinks {
+  facebook?: string;
+  instagram?: string;
+  x?: string;
+  linkedin?: string;
+  youtube?: string;
+}
+
+export interface GeoLocation {
+  lat: number;
+  lng: number;
 }
 
 export interface CtaConfig {
@@ -53,6 +74,7 @@ export interface FaqItem {
 
 export interface DentalTemplateDefinition {
   slug: TemplateSlug;
+  clinicSlug?: string;
   pageTitle: string;
   pageDescription: string;
   heroTitle: string;

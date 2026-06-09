@@ -1,0 +1,23 @@
+{
+  "practiceName": "Sfp Dental Clinic",
+  "practiceAddress": "Zone 45 861-a Vicente Cruz St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 3493 4331",
+  "practiceWebsite": "https://cebudentalimplants.com/content/sfp-dental-clinic-sonia-fiedalan-pare%C3%B1o",
+  "practiceEmail": "info@cebudentalimplants.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "Cebu Dental Implants specializes in providing a range of dental services including dental implants, orthodontic braces, gum treatments, and teeth whitening. They offer their services in a relaxed and friendly environment, ensuring a high level of patient care and satisfaction.",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/cebudentalimplants",
+    "youtube": "https://www.youtube.com/@cebudentalimplants"
+  },
+  "location": {
+    "lat": 14.6112495,
+    "lng": 120.9954507
+  }
+}

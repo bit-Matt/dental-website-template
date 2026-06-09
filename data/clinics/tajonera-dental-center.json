@@ -1,0 +1,28 @@
+{
+  "practiceName": "Tajonera Dental Center",
+  "practiceAddress": "934 Padre Paredes St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8735 1229",
+  "practiceWebsite": "http://www.tajoneradentalcenter.com/",
+  "practiceEmail": "tajoneradentalcenter@gmail.com",
+  "categories": [
+    "Dental clinic",
+    "Dental implants periodontist",
+    "Dental radiology",
+    "Dentist",
+    "Oral surgeon",
+    "Orthodontist",
+    "Pediatric dentist"
+  ],
+  "practiceDescription": "Tajonera Dental Center offers a wide variety of services to meet your oral-health needs. Visit our service pages to learn more, and contact us directly with any additional questions you may have and to schedule a visit!",
+  "socialLinks": {
+    "linkedin": "https://www.linkedin.com/company/tajonera-dental-center"
+  },
+  "location": {
+    "lat": 14.6057912,
+    "lng": 120.9873962
+  }
+}

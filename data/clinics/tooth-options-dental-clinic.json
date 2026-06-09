@@ -1,0 +1,20 @@
+{
+  "practiceName": "Tooth Options Dental Clinic",
+  "practiceAddress": "",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1016",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0925 834 4474",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5998526,
+    "lng": 120.999733
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dr. Bernadette Francisco-maniquiz Dental Clinic",
+  "practiceAddress": "Nicolas Zamora St 1731 1012",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6155825,
+    "lng": 120.9697495
+  }
+}

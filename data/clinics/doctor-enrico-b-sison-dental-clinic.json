@@ -1,0 +1,20 @@
+{
+  "practiceName": "Doctor Enrico B. Sison Dental Clinic",
+  "practiceAddress": "G. Tuazon Street Corner Miguelin Street",
+  "practiceCity": "Manila City",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Orthodontist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6056614,
+    "lng": 121.0012131
+  }
+}

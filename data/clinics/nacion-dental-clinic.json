@@ -1,0 +1,22 @@
+{
+  "practiceName": "Nacion Dental Clinic",
+  "practiceAddress": "Manila Residences Tower 2 1160 Manil…",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 119 9007",
+  "practiceWebsite": "https://www.facebook.com/naciondentalclinicandsupply/",
+  "practiceEmail": "adelemarienacion@gmail.com",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/naciondentalclinicandsupply/"
+  },
+  "location": {
+    "lat": 14.5795469,
+    "lng": 120.9816589
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "practiceName": "Sabado Dental Clinic",
+  "practiceAddress": "Agusto Francisco Street Corner Raymundo Street",
+  "practiceCity": "Manila City",
+  "practiceState": "",
+  "practicePostcode": "1009",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5750103,
+    "lng": 121.0049896
+  }
+}

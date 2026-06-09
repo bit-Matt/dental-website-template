@@ -1,0 +1,22 @@
+{
+  "practiceName": "A.que Dental Care",
+  "practiceAddress": "445 Evangelista St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1001",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0905 550 3040",
+  "practiceWebsite": "https://www.facebook.com/a.quedentalcare/",
+  "practiceEmail": "a.quedentalcare@gmail.com",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/a.quedentalcare/"
+  },
+  "location": {
+    "lat": 14.5994505,
+    "lng": 120.9833322
+  }
+}

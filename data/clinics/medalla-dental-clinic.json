@@ -1,0 +1,23 @@
+{
+  "practiceName": "Medalla Dental Clinic",
+  "practiceAddress": "Corporate Plaza Recoletos St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1002",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0977 616 1247",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic",
+    "Cosmetic dentist",
+    "Dentist",
+    "Oral surgeon"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5881741,
+    "lng": 120.9778793
+  }
+}

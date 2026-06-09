@@ -1,0 +1,20 @@
+{
+  "practiceName": "Dr. Olga Jaen Dental Clinic",
+  "practiceAddress": "Philippines Ma. Orosa St 1000",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1000",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 8522 0866",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.5793369,
+    "lng": 120.9826532
+  }
+}

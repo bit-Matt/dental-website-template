@@ -17,10 +17,27 @@ export function HeroSection({ template }: HeroSectionProps) {
           <p className="text-sm font-semibold uppercase tracking-wide text-sky-700">
             {template.clinicProfile.practiceName}
           </p>
-          <h1 className="gradient-heading mt-3 text-4xl font-semibold tracking-tight md:text-5xl">
+          {template.clinicProfile.categories && template.clinicProfile.categories.length > 0 && (
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {template.clinicProfile.categories.slice(0, 5).map((category) => (
+                <span
+                  key={category}
+                  className="inline-flex items-center rounded-full bg-sky-100/70 px-2.5 py-0.5 text-xs font-semibold text-sky-800"
+                >
+                  {category}
+                </span>
+              ))}
+            </div>
+          )}
+          <h1 className="gradient-heading mt-4 text-4xl font-semibold tracking-tight md:text-5xl">
             {template.heroTitle}
           </h1>
           <p className="mt-5 max-w-xl text-lg text-zinc-700">{template.heroSubtitle}</p>
+          {template.clinicProfile.practiceDescription && (
+            <p className="mt-4 max-w-xl text-sm text-zinc-600 leading-relaxed italic border-l-2 border-sky-200 pl-3">
+              &ldquo;{template.clinicProfile.practiceDescription}&rdquo;
+            </p>
+          )}
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <TrackedCta
               ctaId="hero-booking-cta"

@@ -1,0 +1,22 @@
+{
+  "practiceName": "Dr. K Dental Clinic - Blumentritt",
+  "practiceAddress": "Blumentritt Rd 1329 1015",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0906 053 3737",
+  "practiceWebsite": "https://www.facebook.com/dr.Kdentalmanila/",
+  "practiceEmail": "kdental.dmd@gmail.com",
+  "categories": [
+    "General dentistry"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/dr.Kdentalmanila/"
+  },
+  "location": {
+    "lat": 14.6212063,
+    "lng": 120.995575
+  }
+}

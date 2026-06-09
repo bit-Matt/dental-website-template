@@ -1,0 +1,20 @@
+{
+  "practiceName": "Maitooth Dental Clinic",
+  "practiceAddress": "R. Cristobal St 665",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "(02) 7005 7093",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dentist"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6098909,
+    "lng": 120.9978561
+  }
+}

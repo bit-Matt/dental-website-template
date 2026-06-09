@@ -1,0 +1,20 @@
+{
+  "practiceName": "Javillonar Dental X-ray Services",
+  "practiceAddress": "Dalupan St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental radiology"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6019613,
+    "lng": 120.9873612
+  }
+}

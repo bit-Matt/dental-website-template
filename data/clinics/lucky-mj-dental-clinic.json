@@ -1,0 +1,22 @@
+{
+  "practiceName": "Lucky Mj Dental Clinic",
+  "practiceAddress": "Zone 041 Unit C1 Lindonburg Residences M.v Delos Santos St Barangay 400 691",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0917 157 0972",
+  "practiceWebsite": "http://www.facebook.com/luckymjdentalclinic",
+  "practiceEmail": "luckymjdentalclinic@gmail.com",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/luckymjdentalclinic"
+  },
+  "location": {
+    "lat": 14.6035152,
+    "lng": 120.9905969
+  }
+}

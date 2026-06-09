@@ -1,0 +1,20 @@
+{
+  "practiceName": "Legarda Mnl Dental Clinic",
+  "practiceAddress": "2403 1008 Legarda St",
+  "practiceCity": "Manila",
+  "practiceState": "",
+  "practicePostcode": "1008",
+  "practiceCountry": "Philippines",
+  "practicePhone": "0977 266 3453",
+  "practiceWebsite": "",
+  "practiceEmail": "",
+  "categories": [
+    "Dental clinic"
+  ],
+  "practiceDescription": "",
+  "socialLinks": {},
+  "location": {
+    "lat": 14.6014233,
+    "lng": 120.9936547
+  }
+}
